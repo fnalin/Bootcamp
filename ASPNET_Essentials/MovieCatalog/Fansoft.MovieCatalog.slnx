@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Fansoft.MovieCatalog.Api/">
+    <Project Path="src/Fansoft.MovieCatalog.Api/Fansoft.MovieCatalog.Api.csproj" />
+  </Folder>
+</Solution>
