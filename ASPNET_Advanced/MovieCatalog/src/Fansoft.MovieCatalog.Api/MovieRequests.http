@@ -1,0 +1,49 @@
+@baseUrl = https://localhost:7165
+
+####GET ALL CATEGORIES
+GET {{baseUrl}}/categories
+Accept: application/json
+
+### GET CATEGORIES BY ID
+GET {{baseUrl}}/categories/1
+Accept: application/json
+
+
+####GET ALL MOVIES
+GET {{baseUrl}}/movies
+Accept: application/json
+
+### GET MOVIES BY ID
+GET {{baseUrl}}/movies/1
+Accept: application/json
+
+
+#### CREATE MOVIE
+POST {{baseUrl}}/movies
+Content-Type: application/json
+
+{
+  "title": "Inception",
+  "categoryId": 1,
+  "price": 19.99,
+  "duration": 148,
+  "description": "A mind-bending thriller about dream invasion.",
+  "imageUrl": "https://example.com/inception.jpg",
+  "releaseDate": "2010-07-16"
+}
+
+#### UPDATE MOVIE
+PUT {{baseUrl}}/movies/1
+Content-Type: application/json
+
+{
+  "title": "Inception Updated",
+  "price": 19.99,
+  "duration": 148,
+  "description": "A mind-bending thriller about dream invasion.",
+  "imageUrl": "https://example.com/inception.jpg",
+  "releaseDate": "2010-07-16"
+}
+
+#### DELETE MOVIE
+DELETE {{baseUrl}}/movies/1
